@@ -26,6 +26,4 @@ El proyecto está orientado a reforzar conceptos de programación en Python, uso
 
 Puedes acceder a la aplicación con el siguiente link:
 
-
-
-
+https://app-web-lanzamiento-de-una-moneda.onrender.com/
